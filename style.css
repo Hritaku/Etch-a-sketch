@@ -1,0 +1,16 @@
+.container{
+  display: flex;
+  height: 600px;
+  width: 600px; 
+  border: 1px solid black;
+  margin: auto; 
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+
+.container > div {
+    height: 2.2em;
+    width: 2.2em;
+    border: 1px solid black;
+}
